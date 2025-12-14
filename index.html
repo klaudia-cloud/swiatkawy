@@ -1,0 +1,121 @@
+
+
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Świat kawy</title>
+
+    <style>
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            margin: 0;
+            background: #f7f3ef;
+            color: #3b2f28;
+        }
+
+        header {
+            background: linear-gradient(to right, #8b5a2b, #6b4321);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        h2 {
+            border-bottom: 3px solid #8b5a2b;
+            padding-bottom: 5px;
+            margin-bottom: 25px;
+        }
+
+        .coffee-card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .coffee-card:hover {
+            transform: scale(1.02);
+        }
+
+        .coffee-card img {
+            border-radius: 10px;
+            width: 180px;
+            height: 120px;
+            object-fit: cover;
+        }
+
+        a {
+            color: #8b5a2b;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    Świat kawy
+</header>
+
+<div class="container">
+
+    <h2>Rodzaje kaw</h2>
+
+    <div class="coffee-card">
+        <img src="grafika/espresso.jpg">
+        <div>
+            <h3><a href="espresso.html">Espresso</a></h3>
+            <p>Mocna, intensywna i aromatyczna kawa.</p>
+        </div>
+    </div>
+
+    <div class="coffee-card">
+        <img src="grafika/latte.jpg">
+        <div>
+            <h3><a href="latte.html">Latte</a></h3>
+            <p>Delikatna, mleczna i bardzo popularna.</p>
+        </div>
+    </div>
+
+    <div class="coffee-card">
+        <img src="grafika/cappucino.jpg">
+        <div>
+            <h3><a href="cappuccino.html">Cappuccino</a></h3>
+            <p>Idealne połączenie espresso, mleka i pianki.</p>
+        </div>
+    </div>
+
+    <div class="coffee-card">
+        <img src="grafika/flat white.jpg">
+        <div>
+            <h3><a href="flatwhite.html">Flat White</a></h3>
+            <p>Silniejsza wersja latte z kremową mikro-pianką.</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html> 
